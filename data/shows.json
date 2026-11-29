@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-27T20:04:37Z",
+  "generated_at": "2026-11-29T19:27:04Z",
   "venues": [
     {
       "name": "Mercury Lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/",
       "ok": true,
-      "shows": 97,
+      "shows": 93,
       "skipped": 0,
       "latest_date": "2027-05-07",
       "error": null
@@ -14,7 +14,7 @@
       "name": "Bowery Ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/",
       "ok": true,
-      "shows": 68,
+      "shows": 67,
       "skipped": 2,
       "latest_date": "2027-05-25",
       "error": null
@@ -32,7 +32,7 @@
       "name": "Brooklyn Steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel/",
       "ok": true,
-      "shows": 51,
+      "shows": 50,
       "skipped": 0,
       "latest_date": "2027-06-18",
       "error": null
@@ -41,7 +41,7 @@
       "name": "Webster Hall",
       "url": "https://www.websterhall.com/shows/",
       "ok": true,
-      "shows": 50,
+      "shows": 49,
       "skipped": 0,
       "latest_date": "2027-05-13",
       "error": null
@@ -50,7 +50,7 @@
       "name": "Bowery Presents NYC",
       "url": "https://www.bowerypresents.com/new-york-metro/calendar/",
       "ok": true,
-      "shows": 82,
+      "shows": 81,
       "skipped": 0,
       "latest_date": "2027-08-18",
       "error": null
@@ -59,7 +59,7 @@
       "name": "LPR",
       "url": "https://lpr.com/",
       "ok": true,
-      "shows": 71,
+      "shows": 70,
       "skipped": 0,
       "latest_date": "2027-10-02",
       "error": null
@@ -77,7 +77,7 @@
       "name": "The Grand",
       "url": "https://thegrandcroton.com/",
       "ok": true,
-      "shows": 23,
+      "shows": 21,
       "skipped": 0,
       "latest_date": "2027-02-11",
       "error": null
@@ -86,7 +86,7 @@
       "name": "Tarrytown Music Hall",
       "url": "https://tickets.tarrytownmusichall.org/",
       "ok": true,
-      "shows": 23,
+      "shows": 22,
       "skipped": 0,
       "latest_date": "2027-04-22",
       "error": null
@@ -102,163 +102,6 @@
     }
   ],
   "shows": [
-    {
-      "date": "2026-11-27",
-      "time": "18:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Emmett \u0026 the Dead Ends",
-      "support": [
-        "Dog House"
-      ],
-      "title": "Emmett \u0026 the Dead Ends w/ Dog House",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/emmett-the-dead-ends-w-dog-house/"
-    },
-    {
-      "date": "2026-11-27",
-      "time": "21:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Chemical X",
-      "support": [
-        "Eviction Notice",
-        "Deadly Skies",
-        "Error 403"
-      ],
-      "title": "Chemical X",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/chemical-x/"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "17:00",
-      "venue": "Bowery Ballroom",
-      "room": null,
-      "headliner": "Stayofftherocks Fest",
-      "support": [
-        "Mila Culpa",
-        "mer marcum",
-        "Babe City",
-        "Cooper Moore",
-        "Alana Markel"
-      ],
-      "title": "Stayofftherocks Fest",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/stayofftherocks-fest/"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Racket",
-      "headliner": "Yuki Chiba",
-      "support": [
-        "Niko Rubio",
-        "Yoshi24K"
-      ],
-      "title": "Yuki Chiba / FIRST NORTH AMERICA HEADLINE TOUR",
-      "status": "on_sale",
-      "on_sale_at": "2026-07-24T14:00:00Z",
-      "url": "https://www.axs.com/events/1518069/yuki-chiba-first-north-america-headline-tour-tickets"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "21:00",
-      "venue": "Brooklyn Steel",
-      "room": null,
-      "headliner": "TroyBoi",
-      "support": [
-        "Ero808"
-      ],
-      "title": "TroyBoi",
-      "status": "on_sale",
-      "on_sale_at": "2026-07-10T14:00:00Z",
-      "url": "https://www.axs.com/events/1511342/troyboi-tickets"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "18:30",
-      "venue": "LPR",
-      "room": "Main Space",
-      "headliner": "The Last Waltz",
-      "support": [],
-      "title": "The Last Waltz",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/tlw26nyc/"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "18:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "The Manly Hero",
-      "support": [
-        "Dizzie"
-      ],
-      "title": "The Manly Hero",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/the-manly-hero/"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "21:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Cassie Bouchard",
-      "support": [
-        "Sucker Puncher",
-        "The Nightly Noodle"
-      ],
-      "title": "Cassie Bouchard",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/cassie-bouchard/"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "19:30",
-      "venue": "Tarrytown Music Hall",
-      "room": "MH Studio",
-      "headliner": "Bill Kelly",
-      "support": [],
-      "title": "Bill Kelly",
-      "status": "sold_out",
-      "on_sale_at": "2026-11-13T17:00:00Z",
-      "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3299"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "20:30",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "both",
-      "support": [],
-      "title": "both",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://thegrandcroton.com/happening/both-1"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "22:30",
-      "venue": "Webster Hall",
-      "room": null,
-      "headliner": "Adham",
-      "support": [
-        "Suri",
-        "Dannyboydummy"
-      ],
-      "title": "M.E.A.T. x Webster Hall - Adham + Suri + More",
-      "status": "on_sale",
-      "on_sale_at": "2026-10-16T14:00:00Z",
-      "url": "https://www.axs.com/events/1662617/meat-x-webster-hall-adham-suri-more-tickets"
-    },
     {
       "date": "2026-11-29",
       "time": "17:00",
@@ -288,18 +131,6 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/p-h-0/"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "11:00",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "Live Music Brunch",
-      "support": [],
-      "title": "Live Music Brunch",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://thegrandcroton.com/happening/live-music-brunch-1-wez97"
     },
     {
       "date": "2026-11-30",
