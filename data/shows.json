@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:21:39Z",
+  "generated_at": "2026-12-05T19:25:28Z",
   "venues": [
     {
       "name": "Mercury Lounge",
@@ -14,7 +14,7 @@
       "name": "Bowery Ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/",
       "ok": true,
-      "shows": 71,
+      "shows": 70,
       "skipped": 2,
       "latest_date": "2027-05-25",
       "error": null
@@ -23,7 +23,7 @@
       "name": "Music Hall of Williamsburg",
       "url": "https://www.bowerypresents.com/music-hall-of-williamsburg/",
       "ok": true,
-      "shows": 3,
+      "shows": 2,
       "skipped": 0,
       "latest_date": "2026-12-06",
       "error": null
@@ -32,7 +32,7 @@
       "name": "Brooklyn Steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel/",
       "ok": true,
-      "shows": 47,
+      "shows": 46,
       "skipped": 0,
       "latest_date": "2027-06-24",
       "error": null
@@ -41,7 +41,7 @@
       "name": "Webster Hall",
       "url": "https://www.websterhall.com/shows/",
       "ok": true,
-      "shows": 47,
+      "shows": 46,
       "skipped": 0,
       "latest_date": "2027-05-13",
       "error": null
@@ -50,7 +50,7 @@
       "name": "Bowery Presents NYC",
       "url": "https://www.bowerypresents.com/new-york-metro/calendar/",
       "ok": true,
-      "shows": 89,
+      "shows": 88,
       "skipped": 0,
       "latest_date": "2027-08-18",
       "error": null
@@ -77,7 +77,7 @@
       "name": "The Grand",
       "url": "https://thegrandcroton.com/",
       "ok": true,
-      "shows": 23,
+      "shows": 22,
       "skipped": 0,
       "latest_date": "2027-02-11",
       "error": null
@@ -86,7 +86,7 @@
       "name": "Tarrytown Music Hall",
       "url": "https://tickets.tarrytownmusichall.org/",
       "ok": true,
-      "shows": 24,
+      "shows": 23,
       "skipped": 0,
       "latest_date": "2027-04-28",
       "error": null
@@ -95,7 +95,7 @@
       "name": "Bearsville Theater",
       "url": "https://bearsvilletheater.com/",
       "ok": true,
-      "shows": 33,
+      "shows": 32,
       "skipped": 0,
       "latest_date": "2027-06-20",
       "error": null
@@ -103,194 +103,20 @@
   ],
   "shows": [
     {
-      "date": "2026-12-04",
-      "time": "20:00",
-      "venue": "Bearsville Theater",
-      "room": null,
-      "headliner": "Martin Sexton",
-      "support": [],
-      "title": "Martin Sexton",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://www.etix.com/ticket/p/60847144/martin-sexton-woodstock-bearsville-theater?partner_id=100"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "19:30",
-      "venue": "Bowery Ballroom",
-      "room": null,
-      "headliner": "The 8 Nights of Hanukkah",
-      "support": [
-        "Yo La Tengo"
-      ],
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "status": "sold_out",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo/"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Racket",
-      "headliner": "Kyle Gordon",
-      "support": [],
-      "title": "Kyle Gordon",
-      "status": "on_sale",
-      "on_sale_at": "2026-06-05T14:00:00Z",
-      "url": "https://www.axs.com/events/1471934/kyle-gordon-tickets"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Terminal 5",
-      "headliner": "CupcakKe",
-      "support": [
-        "Aye D1",
-        "Daisy"
-      ],
-      "title": "CupcakKe",
-      "status": "on_sale",
-      "on_sale_at": "2026-08-06T17:00:00Z",
-      "url": "https://www.axs.com/events/1542144/cupcakke-tickets"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "21:00",
-      "venue": "Brooklyn Steel",
-      "room": null,
-      "headliner": "Daily Bread",
-      "support": [
-        "ProbCause",
-        "Noetika"
-      ],
-      "title": "Daily Bread",
-      "status": "on_sale",
-      "on_sale_at": "2026-07-17T14:00:00Z",
-      "url": "https://www.axs.com/events/1518058/daily-bread-tickets"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "23:00",
-      "venue": "LPR",
-      "room": "Main Space",
-      "headliner": "WHO’S DANCING?™",
-      "support": [],
-      "title": "WHO’S DANCING?™",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/wd26nyc/"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "18:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "People I’ve Met",
-      "support": [
-        "Cooper Moore"
-      ],
-      "title": "People I’ve Met",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/people-ive-met/"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "21:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Toona",
-      "support": [
-        "Kingsland"
-      ],
-      "title": "Toona, Kingsland",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/toona-kingsland/"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:00",
-      "venue": "Music Hall of Williamsburg",
-      "room": null,
-      "headliner": "Julien Baker",
-      "support": [
-        "Grumpy"
-      ],
-      "title": "Julien Baker",
-      "status": "on_sale",
-      "on_sale_at": "2026-11-20T15:00:00Z",
-      "url": "https://www.axs.com/events/1700579/julien-baker-tickets"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:00",
-      "venue": "Tarrytown Music Hall",
-      "room": null,
-      "headliner": "Chris Isaak On Tour for the Holidays",
-      "support": [],
-      "title": "Chris Isaak On Tour for the Holidays",
-      "status": "on_sale",
-      "on_sale_at": "2026-09-11T16:00:00Z",
-      "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3275"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "21:00",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "DOS BELOS",
-      "support": [],
-      "title": "DOS BELOS",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://thegrandcroton.com/happening/dos-belos-1"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "19:30",
-      "venue": "Webster Hall",
-      "room": null,
-      "headliner": "Shintaro Sakamoto",
-      "support": [
-        "Hannah Cohen"
-      ],
-      "title": "Shintaro Sakamoto",
-      "status": "on_sale",
-      "on_sale_at": "2026-06-26T14:00:00Z",
-      "url": "https://www.axs.com/events/1496223/shintaro-sakamoto-tickets"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "23:59",
-      "venue": "Webster Hall",
-      "room": null,
-      "headliner": "DJ Mandy",
-      "support": [
-        "Love Language"
-      ],
-      "title": "DJ Mandy",
-      "status": "on_sale",
-      "on_sale_at": "2026-10-09T14:00:00Z",
-      "url": "https://www.axs.com/events/1642561/dj-mandy-tickets"
-    },
-    {
       "date": "2026-12-05",
       "time": "16:00",
       "venue": "Bearsville Theater",
       "room": null,
-      "headliner": "Cosmic Charlie Brown Christmas",
+      "headliner": "SOLD OUT Cosmic Charlie Brown Christmas",
       "support": [
         "Jason Crosby",
         "Johnny Kimock",
         "Kevin Reilly"
       ],
-      "title": "Cosmic Charlie Brown Christmas ft. Jason Crosby, Johnny Kimock, \u0026 Kevin Reilly",
+      "title": "SOLD OUT Cosmic Charlie Brown Christmas ft. Jason Crosby, Johnny Kimock, \u0026 Kevin Reilly",
       "status": "unknown",
       "on_sale_at": null,
-      "url": "https://www.etix.com/ticket/p/40376806/cosmic-charlie-brown-christmas-ftjason-crosbyjohnny-kimockkevin-reilly-woodstock-bearsville-theater?partner_id=100"
+      "url": "https://www.etix.com/ticket/p/40376806/sold-out-cosmic-charlie-brown-christmas-ftjason-crosbyjohnny-kimockkevin-reilly-woodstock-bearsville-theater?partner_id=100"
     },
     {
       "date": "2026-12-05",
@@ -2010,6 +1836,18 @@
       "url": "https://mercuryeastpresents.com/tm-event/day-drooler-why-another-kmph/"
     },
     {
+      "date": "2026-12-21",
+      "time": "21:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Mevius",
+      "support": [],
+      "title": "Mevius",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/mevius/"
+    },
+    {
       "date": "2026-12-22",
       "time": "18:00",
       "venue": "Mercury Lounge",
@@ -2536,7 +2374,10 @@
       "venue": "Mercury Lounge",
       "room": null,
       "headliner": "Tender Misfit",
-      "support": [],
+      "support": [
+        "Zoe Ko",
+        "Jessica Woodlee"
+      ],
       "title": "Tender Misfit",
       "status": "on_sale",
       "on_sale_at": null,
@@ -3597,7 +3438,7 @@
       "headliner": "WayV",
       "support": [],
       "title": "WayV",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-04T21:00:00Z",
       "url": "https://www.axs.com/events/1710628/wayv-tickets"
     },
@@ -4208,6 +4049,18 @@
     },
     {
       "date": "2027-02-26",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Jess Lee",
+      "support": [],
+      "title": "Jess Lee",
+      "status": "coming_soon",
+      "on_sale_at": "2026-12-11T18:00:00Z",
+      "url": "https://www.axs.com/events/1732815/jess-lee-tickets"
+    },
+    {
+      "date": "2027-02-26",
       "time": "22:00",
       "venue": "Brooklyn Steel",
       "room": null,
@@ -4796,6 +4649,18 @@
       "url": "https://mercuryeastpresents.com/tm-event/night-zero-breaking-ice-tour/"
     },
     {
+      "date": "2027-03-18",
+      "time": "20:00",
+      "venue": "Webster Hall",
+      "room": null,
+      "headliner": "Lennon Stella",
+      "support": [],
+      "title": "Lennon Stella",
+      "status": "coming_soon",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1732850/lennon-stella-tickets"
+    },
+    {
       "date": "2027-03-19",
       "time": "20:00",
       "venue": "Bearsville Theater",
@@ -4887,7 +4752,7 @@
         "Colorblind"
       ],
       "title": "Dayseeker",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-04T15:00:00Z",
       "url": "https://www.axs.com/events/1721128/dayseeker-tickets"
     },
@@ -5179,7 +5044,7 @@
       "headliner": "SZN4",
       "support": [],
       "title": "SZN4: I Fear Tour",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-04T15:00:00Z",
       "url": "https://www.axs.com/events/1721131/szn4-i-fear-tour-tickets"
     },
@@ -5263,7 +5128,7 @@
       "headliner": "Bronx Wanderers",
       "support": [],
       "title": "Bronx Wanderers",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-04T15:00:00Z",
       "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3303"
     },
@@ -5404,7 +5269,7 @@
       "headliner": "The Backfires",
       "support": [],
       "title": "The Backfires",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-04T15:00:00Z",
       "url": "https://www.axs.com/events/1721127/the-backfires-tickets"
     },
@@ -5913,6 +5778,20 @@
       "url": "https://mercuryeastpresents.com/tm-event/yellow-house/"
     },
     {
+      "date": "2027-04-26",
+      "time": "21:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Yellow House",
+      "support": [
+        "Habe"
+      ],
+      "title": "Yellow House",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/yellow-house-2/"
+    },
+    {
       "date": "2027-04-28",
       "time": "20:00",
       "venue": "Tarrytown Music Hall",
@@ -5960,9 +5839,21 @@
       "headliner": "elbow",
       "support": [],
       "title": "elbow - Asleep In The Back 25th Anniversary Tour",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-04T15:00:00Z",
       "url": "https://www.axs.com/events/1724049/elbow-asleep-in-the-back-25th-anniversary-tour-tickets"
+    },
+    {
+      "date": "2027-04-30",
+      "time": "18:30",
+      "venue": "LPR",
+      "room": "Main Space",
+      "headliner": "Sam Amidon",
+      "support": [],
+      "title": "Sam Amidon",
+      "status": "unknown",
+      "on_sale_at": null,
+      "url": "https://lpr.com/lpr_events/sa27nyc/"
     },
     {
       "date": "2027-04-30",
@@ -6494,7 +6385,7 @@
         "PHIL KANE"
       ],
       "title": "Joshua Slone",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-04T15:00:00Z",
       "url": "https://www.axs.com/events/1723005/joshua-slone-tickets"
     },
