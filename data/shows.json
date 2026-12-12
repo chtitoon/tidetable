@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-10T01:36:54Z",
+  "generated_at": "2026-12-12T04:22:48Z",
   "venues": [
     {
       "name": "Mercury Lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/",
       "ok": true,
-      "shows": 94,
+      "shows": 95,
       "skipped": 0,
-      "latest_date": "2027-05-07",
+      "latest_date": "2027-06-04",
       "error": null
     },
     {
       "name": "Bowery Ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/",
       "ok": true,
-      "shows": 71,
+      "shows": 72,
       "skipped": 2,
       "latest_date": "2027-05-26",
       "error": null
@@ -26,22 +26,22 @@
       "shows": 0,
       "skipped": 0,
       "latest_date": null,
-      "error": "decoding feed: json: cannot unmarshal number into Go struct field aegEvent.events.eventId of type string"
+      "error": "0 shows"
     },
     {
       "name": "Brooklyn Steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel/",
-      "ok": false,
-      "shows": 0,
+      "ok": true,
+      "shows": 46,
       "skipped": 0,
-      "latest_date": null,
-      "error": "decoding feed: json: cannot unmarshal number into Go struct field aegEvent.events.eventId of type string"
+      "latest_date": "2027-06-24",
+      "error": null
     },
     {
       "name": "Webster Hall",
       "url": "https://www.websterhall.com/shows/",
       "ok": true,
-      "shows": 50,
+      "shows": 51,
       "skipped": 0,
       "latest_date": "2027-05-26",
       "error": null
@@ -49,17 +49,17 @@
     {
       "name": "Bowery Presents NYC",
       "url": "https://www.bowerypresents.com/new-york-metro/calendar/",
-      "ok": false,
-      "shows": 0,
+      "ok": true,
+      "shows": 88,
       "skipped": 0,
-      "latest_date": null,
-      "error": "decoding feed: json: cannot unmarshal number into Go struct field aegEvent.events.eventId of type string"
+      "latest_date": "2027-08-18",
+      "error": null
     },
     {
       "name": "LPR",
       "url": "https://lpr.com/",
       "ok": true,
-      "shows": 72,
+      "shows": 71,
       "skipped": 0,
       "latest_date": "2027-10-02",
       "error": null
@@ -77,7 +77,7 @@
       "name": "The Grand",
       "url": "https://thegrandcroton.com/",
       "ok": true,
-      "shows": 32,
+      "shows": 30,
       "skipped": 0,
       "latest_date": "2027-02-27",
       "error": null
@@ -95,200 +95,13 @@
       "name": "Bearsville Theater",
       "url": "https://bearsvilletheater.com/",
       "ok": true,
-      "shows": 31,
+      "shows": 30,
       "skipped": 0,
       "latest_date": "2027-06-20",
       "error": null
     }
   ],
   "shows": [
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "venue": "Bearsville Theater",
-      "room": null,
-      "headliner": "Mihali presents",
-      "support": [
-        "Stone Throwers"
-      ],
-      "title": "Mihali presents: Mihalidaze",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://www.etix.com/ticket/p/88733902/mihali-presentsmihalidaze-woodstock-bearsville-theater?partner_id=100"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "19:30",
-      "venue": "Bowery Ballroom",
-      "room": null,
-      "headliner": "The 8 Nights of Hanukkah",
-      "support": [
-        "Yo La Tengo"
-      ],
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-3/"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "18:00",
-      "venue": "LPR",
-      "room": "Main Space",
-      "headliner": "Jackie Evans",
-      "support": [],
-      "title": "Jackie Evans",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/jackie0226nyc/"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "18:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Devon Gabriella",
-      "support": [
-        "Kristiane"
-      ],
-      "title": "Devon Gabriella",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/devon-gabriella/"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "21:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Devkota",
-      "support": [
-        "NateTaylorr",
-        "Zeke Pujols"
-      ],
-      "title": "Devkota: Recovery Nights",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/devkota-recovery-nights/"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "19:30",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "Bluegrass Night",
-      "support": [
-        "Bigdraw \u0026 Friends"
-      ],
-      "title": "Bluegrass Night with Bigdraw \u0026 Friends",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://thegrandcroton.com/happening/bluegrass-night-with-bigdraw-friends-hpbeb"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "venue": "Webster Hall",
-      "room": null,
-      "headliner": "Shakey Graves",
-      "support": [
-        "Jobi Riccio"
-      ],
-      "title": "Shakey Graves - Fondness, Etc. Tour",
-      "status": "on_sale",
-      "on_sale_at": "2026-05-20T14:00:00Z",
-      "url": "https://www.axs.com/events/1446599/shakey-graves-fondness-etc-tour-tickets"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "19:30",
-      "venue": "Bowery Ballroom",
-      "room": null,
-      "headliner": "The 8 Nights of Hanukkah",
-      "support": [
-        "Yo La Tengo"
-      ],
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-4/"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "19:00",
-      "venue": "LPR",
-      "room": "Main Space",
-      "headliner": "Steven Page",
-      "support": [],
-      "title": "Steven Page",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/spt26nyc/"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Antonia Mila",
-      "support": [],
-      "title": "Antonia Mila",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/antonia-mila/"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Joe Jordan",
-      "support": [
-        "Blake Tyler"
-      ],
-      "title": "Joe Jordan: The Heart Sessions Tour",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/joe-jordan-the-heart-sessions-tour/"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "20:00",
-      "venue": "Tarrytown Music Hall",
-      "room": null,
-      "headliner": "50th Anniversary of The Last Waltz",
-      "support": [
-        "The THE BAND Band"
-      ],
-      "title": "50th Anniversary of The Last Waltz ft. The THE BAND Band \u0026 Special Guests",
-      "status": "on_sale",
-      "on_sale_at": "2026-07-17T16:00:00Z",
-      "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3237"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "20:00",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "Sea Glass",
-      "support": [],
-      "title": "Sea Glass",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://events.ticketleap.com/tickets/thegrandcroton/sea-glass"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "20:00",
-      "venue": "Webster Hall",
-      "room": null,
-      "headliner": "Chicks in the Office",
-      "support": [],
-      "title": "Chicks in the Office",
-      "status": "on_sale",
-      "on_sale_at": "2026-09-14T16:00:00Z",
-      "url": "https://www.axs.com/events/1608380/chicks-in-the-office-tickets"
-    },
     {
       "date": "2026-12-11",
       "time": "20:00",
@@ -313,9 +126,49 @@
         "Yo La Tengo"
       ],
       "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "status": "on_sale",
+      "status": "unknown",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-5/"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Knockdown Center",
+      "headliner": "LCD Soundsystem",
+      "support": [
+        "Victoryland"
+      ],
+      "title": "LCD Soundsystem",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-09T14:00:00Z",
+      "url": "https://www.axs.com/events/1636869/lcd-soundsystem-tickets"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "21:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Pup Punk",
+      "support": [
+        "The Buddy System Forever"
+      ],
+      "title": "Pup Punk",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-02T16:00:00Z",
+      "url": "https://www.axs.com/events/1583743/pup-punk-tickets"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "f5ve",
+      "support": [],
+      "title": "f5ve",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1645190/f5ve-tickets"
     },
     {
       "date": "2026-12-11",
@@ -349,7 +202,7 @@
       "headliner": "Tall Heights",
       "support": [],
       "title": "Tall Heights",
-      "status": "on_sale",
+      "status": "unknown",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/tall-heights/"
     },
@@ -375,7 +228,7 @@
       "headliner": "Big Bad Voodoo Daddy's Wild and Swingin’ Holiday Party",
       "support": [],
       "title": "Big Bad Voodoo Daddy's Wild and Swingin’ Holiday Party",
-      "status": "on_sale",
+      "status": "unknown",
       "on_sale_at": "2026-08-28T16:00:00Z",
       "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3270"
     },
@@ -410,14 +263,14 @@
       "time": "20:00",
       "venue": "Bearsville Theater",
       "room": null,
-      "headliner": "An Intimate Evening",
+      "headliner": "*SOLD OUT* An Intimate Evening",
       "support": [
         "Moe."
       ],
-      "title": "An Intimate Evening with Moe.",
+      "title": "*SOLD OUT* An Intimate Evening with Moe.",
       "status": "unknown",
       "on_sale_at": null,
-      "url": "https://www.etix.com/ticket/p/67819314/an-intimate-evening-with-moe-woodstock-bearsville-theater?partner_id=100"
+      "url": "https://www.etix.com/ticket/p/67819314/sold-outan-intimate-evening-with-moe-woodstock-bearsville-theater?partner_id=100"
     },
     {
       "date": "2026-12-12",
@@ -432,6 +285,48 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/wild-pink/"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Knockdown Center",
+      "headliner": "LCD Soundsystem",
+      "support": [
+        "Victoryland"
+      ],
+      "title": "LCD Soundsystem",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-09T14:00:00Z",
+      "url": "https://www.axs.com/events/1636872/lcd-soundsystem-tickets"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "22:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Amtrac",
+      "support": [
+        "Stello"
+      ],
+      "title": "Amtrac",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-23T16:00:00Z",
+      "url": "https://www.axs.com/events/1716952/amtrac-tickets"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Jai Wolf",
+      "support": [
+        "Koastle"
+      ],
+      "title": "Jai Wolf",
+      "status": "on_sale",
+      "on_sale_at": "2026-06-26T14:00:00Z",
+      "url": "https://www.axs.com/events/1496634/jai-wolf-tickets"
     },
     {
       "date": "2026-12-12",
@@ -452,7 +347,7 @@
       "room": null,
       "headliner": "THE RED PARTY",
       "support": [],
-      "title": "THE RED PARTY: Our Annual Holiday Party!",
+      "title": "THE RED PARTY: Our Annual Holiday Party! w/ Modele",
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/the-red-party-our-annual-holiday-party/"
@@ -532,6 +427,34 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/mack-keane/"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Knockdown Center",
+      "headliner": "LCD Soundsystem",
+      "support": [
+        "Victoryland"
+      ],
+      "title": "LCD Soundsystem",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-09T14:00:00Z",
+      "url": "https://www.axs.com/events/1636873/lcd-soundsystem-tickets"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Miniature Tigers",
+      "support": [
+        "the booyah! kids"
+      ],
+      "title": "Miniature Tigers",
+      "status": "on_sale",
+      "on_sale_at": "2026-07-16T16:00:00Z",
+      "url": "https://www.axs.com/events/1516037/miniature-tigers-tickets"
     },
     {
       "date": "2026-12-13",
@@ -676,6 +599,18 @@
     },
     {
       "date": "2026-12-15",
+      "time": "19:30",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Political Gabfest Conundrums",
+      "support": [],
+      "title": "Political Gabfest Conundrums: Live in NYC",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1716947/political-gabfest-conundrums-live-in-nyc-tickets"
+    },
+    {
+      "date": "2026-12-15",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -740,6 +675,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/lenny-kaye-special-guest/"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Andrea Bocelli",
+      "support": [],
+      "title": "Andrea Bocelli",
+      "status": "on_sale",
+      "on_sale_at": "2026-02-06T15:00:00Z",
+      "url": "https://www.axs.com/events/1304840/andrea-bocelli-tickets"
     },
     {
       "date": "2026-12-16",
@@ -810,6 +757,32 @@
     },
     {
       "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Andrea Bocelli",
+      "support": [],
+      "title": "Andrea Bocelli",
+      "status": "on_sale",
+      "on_sale_at": "2026-02-06T15:00:00Z",
+      "url": "https://www.axs.com/events/1313990/andrea-bocelli-tickets"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Holidelic",
+      "support": [
+        "- Vernon Reid from Living Colour"
+      ],
+      "title": "Holidelic",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-06T14:00:00Z",
+      "url": "https://www.axs.com/events/1644694/holidelic-tickets"
+    },
+    {
+      "date": "2026-12-17",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -873,6 +846,49 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/matt-rogers-this-time-its-really-christmas-tour/"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Kings Theatre",
+      "headliner": "Lord Huron",
+      "support": [],
+      "title": "An Evening with Lord Huron",
+      "status": "on_sale",
+      "on_sale_at": "2026-08-07T14:00:00Z",
+      "url": "https://www.axs.com/events/1546644/an-evening-with-lord-huron-tickets"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "The Cropsey Records Christmas Rumble",
+      "support": [
+        "SBCW WRESTLING",
+        "Contract",
+        "SAMSARA",
+        "Uncle Skunk"
+      ],
+      "title": "The Cropsey Records Christmas Rumble",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-06T14:00:00Z",
+      "url": "https://www.axs.com/events/1644704/the-cropsey-records-christmas-rumble-tickets"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "22:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "LYNY",
+      "support": [
+        "No Signal (FROSTTOP x RemK)"
+      ],
+      "title": "LYNY",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-25T14:00:00Z",
+      "url": "https://www.axs.com/events/1622811/lyny-tickets"
     },
     {
       "date": "2026-12-18",
@@ -953,6 +969,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/matt-rogers-this-time-its-really-christmas-tour-2/"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Kings Theatre",
+      "headliner": "Lord Huron",
+      "support": [],
+      "title": "An Evening with Lord Huron",
+      "status": "on_sale",
+      "on_sale_at": "2026-08-07T14:00:00Z",
+      "url": "https://www.axs.com/events/1546645/an-evening-with-lord-huron-tickets"
     },
     {
       "date": "2026-12-19",
@@ -1305,12 +1333,55 @@
     },
     {
       "date": "2026-12-31",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "The DJ Amsal Experience",
+      "support": [
+        "Dr. Srimix",
+        "DJ Anupya",
+        "Sidd Kel"
+      ],
+      "title": "The DJ Amsal Experience",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-27T16:00:00Z",
+      "url": "https://www.axs.com/events/1680083/the-dj-amsal-experience-tickets"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "22:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Ian Asher",
+      "support": [],
+      "title": "Ian Asher",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1645177/ian-asher-tickets"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "22:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "William Black",
+      "support": [
+        "SPORTMODE",
+        "echod"
+      ],
+      "title": "William Black New Year's Eve",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-15T14:00:00Z",
+      "url": "https://www.axs.com/events/1610753/william-black-new-years-eve-tickets"
+    },
+    {
+      "date": "2026-12-31",
       "time": "21:30",
       "venue": "Mercury Lounge",
       "room": null,
-      "headliner": "The Nite Church presents",
+      "headliner": "FOREVER YOUNG",
       "support": [],
-      "title": "The Nite Church presents: The Annual New Year’s New Wave Celebration",
+      "title": "FOREVER YOUNG: The Annual New Year’s Eve New Year Celebration",
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/the-nite-church-presents-the-annual-new-years-new-wave-celebration/"
@@ -1338,6 +1409,18 @@
       "status": "on_sale",
       "on_sale_at": "2026-11-17T17:00:00Z",
       "url": "https://www.axs.com/events/1704391/heated-rivalry-night-new-year-s-eve-tickets"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Ian Asher",
+      "support": [],
+      "title": "Ian Asher",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1662610/ian-asher-tickets"
     },
     {
       "date": "2027-01-02",
@@ -1439,6 +1522,18 @@
     },
     {
       "date": "2027-01-08",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Joe McGinty \u0026 The Loser's Lounge Present",
+      "support": [],
+      "title": "Joe McGinty \u0026 The Loser's Lounge Present: THE BOWIE BIRTHDAY PARTY!",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-02T17:00:00Z",
+      "url": "https://www.axs.com/events/1726749/joe-mcginty-the-losers-lounge-present-the-bowie-birthday-party-tickets"
+    },
+    {
+      "date": "2027-01-08",
       "time": "18:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -1477,6 +1572,32 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/the-cab-ellis-orchestra/"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "23:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Ibro Nadio",
+      "support": [],
+      "title": "Ibro Nadio",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-08T14:00:00Z",
+      "url": "https://www.axs.com/events/1649166/ibro-nadio-tickets"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "PORTUGAL. THE MAN",
+      "support": [
+        "Anthony Green"
+      ],
+      "title": "PORTUGAL. THE MAN: IN THE MOUNTAIN IN THE CLOUD – 15 Year Anniversary Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1676077/portugal-the-man-in-the-mountain-in-the-cloud-15-year-anniversary-tour-tickets"
     },
     {
       "date": "2027-01-09",
@@ -1740,6 +1861,32 @@
     },
     {
       "date": "2027-01-16",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Solar Federation",
+      "support": [],
+      "title": "Solar Federation: A Tribute to Rush",
+      "status": "on_sale",
+      "on_sale_at": "2026-05-08T14:00:00Z",
+      "url": "https://www.axs.com/events/1434425/solar-federation-a-tribute-to-rush-tickets"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "The Music of Hey Arnold! Live!",
+      "support": [
+        "Feat. Jim Lang and The PS 118 AllStars with Special Guest Craig Bartlett"
+      ],
+      "title": "The Music of Hey Arnold! Live!",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1706806/the-music-of-hey-arnold-live-tickets"
+    },
+    {
+      "date": "2027-01-16",
       "time": "18:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -1818,6 +1965,18 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://thegrandcroton.com/happening/live-music-brunch-2-m9aw4-z4x2e-ttpwn-g4948"
+    },
+    {
+      "date": "2027-01-18",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Ninajirachi",
+      "support": [],
+      "title": "Ninajirachi",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-24T14:00:00Z",
+      "url": "https://www.axs.com/events/1621575/ninajirachi-tickets"
     },
     {
       "date": "2027-01-18",
@@ -1948,6 +2107,33 @@
     },
     {
       "date": "2027-01-22",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Dead Pioneers",
+      "support": [
+        "Iron Roses",
+        "Chilton"
+      ],
+      "title": "Dead Pioneers",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-11T14:00:00Z",
+      "url": "https://www.axs.com/events/1602497/dead-pioneers-tickets"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "21:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "3BallMTY",
+      "support": [],
+      "title": "3BallMTY",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-11T17:00:00Z",
+      "url": "https://www.axs.com/events/1605544/3ballmty-tickets"
+    },
+    {
+      "date": "2027-01-22",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -2019,6 +2205,49 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/rainer-maria-first-day-back/"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Beacon Theatre",
+      "headliner": "Grace Potter",
+      "support": [
+        "Pokey LaFarge"
+      ],
+      "title": "Grace Potter \u0026 The Trespassers",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1694846/grace-potter-the-trespassers-tickets"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "There, There",
+      "support": [],
+      "title": "There, There",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T14:00:00Z",
+      "url": "https://www.axs.com/events/1664452/there-there-tickets"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "SABAI",
+      "support": [
+        "HOANG",
+        "AU5",
+        "Johnny Chay",
+        "NGHTSHIFT"
+      ],
+      "title": "SABAI x HOANG",
+      "status": "on_sale",
+      "on_sale_at": "2026-07-24T14:00:00Z",
+      "url": "https://www.axs.com/events/1527345/sabai-x-hoang-tickets"
     },
     {
       "date": "2027-01-23",
@@ -2132,6 +2361,32 @@
       "url": "https://mercuryeastpresents.com/tm-event/mollie-elizabeth-people-pleaser-live-2/"
     },
     {
+      "date": "2027-01-25",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Rayland Baxter",
+      "support": [
+        "Dylan LeBlanc"
+      ],
+      "title": "Rayland Baxter: The True Violet Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-25T14:00:00Z",
+      "url": "https://www.axs.com/events/1617587/rayland-baxter-the-true-violet-tour-tickets"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Chuck Palahniuk",
+      "support": [],
+      "title": "Chuck Palahniuk: Galleria w/ Eric LaRocca",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-03T15:00:00Z",
+      "url": "https://www.axs.com/events/1732869/chuck-palahniuk-galleria-w-eric-larocca-tickets"
+    },
+    {
       "date": "2027-01-26",
       "time": "18:00",
       "venue": "Mercury Lounge",
@@ -2235,6 +2490,30 @@
     },
     {
       "date": "2027-01-29",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "KAMIJO",
+      "support": [],
+      "title": "KAMIJO",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-02T20:00:00Z",
+      "url": "https://www.axs.com/events/1666220/kamijo-tickets"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Song Dongye",
+      "support": [],
+      "title": "Song Dongye",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-28T19:00:00Z",
+      "url": "https://www.axs.com/events/1634320/song-dongye-tickets"
+    },
+    {
+      "date": "2027-01-29",
       "time": "21:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -2280,6 +2559,46 @@
       "status": "on_sale",
       "on_sale_at": "2026-11-13T15:00:00Z",
       "url": "https://www.axs.com/events/1694880/wonho-2027-world-tour-noche-tickets"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "18:00",
+      "venue": "Bowery Ballroom",
+      "room": null,
+      "headliner": "Autonomy Forever",
+      "support": [
+        "Cortisa Star",
+        "Suzy Clue",
+        "Drook"
+      ],
+      "title": "Autonomy Forever: An Abortion Access Benefit",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/autonomy-forever-an-abortion-access-benefit/"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Luh Kel",
+      "support": [],
+      "title": "Luh Kel",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1695079/luh-kel-tickets"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "22:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "IMRAN KHAN LIVE IN NEW YORK",
+      "support": [],
+      "title": "IMRAN KHAN LIVE IN NEW YORK",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-02T15:00:00Z",
+      "url": "https://www.axs.com/events/1729160/imran-khan-live-in-new-york-tickets"
     },
     {
       "date": "2027-01-30",
@@ -2445,6 +2764,20 @@
     {
       "date": "2027-02-04",
       "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "feeble little horse",
+      "support": [
+        "Snuggle"
+      ],
+      "title": "feeble little horse",
+      "status": "on_sale",
+      "on_sale_at": "2026-05-29T14:00:00Z",
+      "url": "https://www.axs.com/events/1457698/feeble-little-horse-tickets"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "20:00",
       "venue": "Webster Hall",
       "room": null,
       "headliner": "DakhaBrakha",
@@ -2465,6 +2798,18 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://www.etix.com/ticket/p/79758874/don-was-and-the-pandetroit-ensemble-woodstock-bearsville-theater?partner_id=100"
+    },
+    {
+      "date": "2027-02-05",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "La Roux",
+      "support": [],
+      "title": "La Roux",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-02T14:00:00Z",
+      "url": "https://www.axs.com/events/1613779/la-roux-tickets"
     },
     {
       "date": "2027-02-05",
@@ -2592,9 +2937,9 @@
       "room": "Main Space",
       "headliner": "Helado Negro",
       "support": [
-        "Kate Stables (This is the Kit) and Sō Percussion"
+        "Kate Stables \u0026 Sō Percussion"
       ],
-      "title": "Helado Negro, Kate Stables (This is the Kit) and Sō Percussion",
+      "title": "Helado Negro, Kate Stables \u0026 Sō Percussion",
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://lpr.com/lpr_events/hnsp27nyc/"
@@ -2666,6 +3011,46 @@
     },
     {
       "date": "2027-02-11",
+      "time": null,
+      "venue": "Bowery Presents NYC",
+      "room": "Infosys Theater at Madison Square Garden",
+      "headliner": "WayV",
+      "support": [],
+      "title": "WayV",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-04T21:00:00Z",
+      "url": "https://www.axs.com/events/1710628/wayv-tickets"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Alan Walker",
+      "support": [
+        "TELYKAST"
+      ],
+      "title": "Alan Walker",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-18T14:00:00Z",
+      "url": "https://www.axs.com/events/1607306/alan-walker-tickets"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Dinosaur Jr.",
+      "support": [
+        "Horse Jumper of Love"
+      ],
+      "title": "Dinosaur Jr.",
+      "status": "on_sale",
+      "on_sale_at": "2026-08-28T16:00:00Z",
+      "url": "https://www.axs.com/events/1587767/dinosaur-jr-tickets"
+    },
+    {
+      "date": "2027-02-11",
       "time": "19:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -2691,6 +3076,48 @@
       "url": "https://events.ticketleap.com/tickets/thegrandcroton/lucy-woodward-juliet-lloyd"
     },
     {
+      "date": "2027-02-11",
+      "time": "16:00",
+      "venue": "Webster Hall",
+      "room": null,
+      "headliner": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "support": [
+        "Show One | TITUS Noir"
+      ],
+      "title": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-10T15:00:00Z",
+      "url": "https://www.axs.com/events/1738328/new-york-fashion-week-titus-runway-feb-2027-tickets"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "18:00",
+      "venue": "Webster Hall",
+      "room": null,
+      "headliner": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "support": [
+        "Show Two | TITUS Studio"
+      ],
+      "title": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-10T15:00:00Z",
+      "url": "https://www.axs.com/events/1738343/new-york-fashion-week-titus-runway-feb-2027-tickets"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "Webster Hall",
+      "room": null,
+      "headliner": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "support": [
+        "Show Three | TITUS Finale"
+      ],
+      "title": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-10T15:00:00Z",
+      "url": "https://www.axs.com/events/1738344/new-york-fashion-week-titus-runway-feb-2027-tickets"
+    },
+    {
       "date": "2027-02-12",
       "time": "20:00",
       "venue": "Bearsville Theater",
@@ -2701,6 +3128,34 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://www.etix.com/ticket/p/93226749/the-weight-band-woodstock-bearsville-theater?partner_id=100"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "21:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Alan Walker",
+      "support": [
+        "TELYKAST"
+      ],
+      "title": "Alan Walker",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-18T14:00:00Z",
+      "url": "https://www.axs.com/events/1608395/alan-walker-tickets"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Dinosaur Jr.",
+      "support": [
+        "Starcrawler"
+      ],
+      "title": "Dinosaur Jr.",
+      "status": "on_sale",
+      "on_sale_at": "2026-08-28T16:00:00Z",
+      "url": "https://www.axs.com/events/1587768/dinosaur-jr-tickets"
     },
     {
       "date": "2027-02-12",
@@ -2739,6 +3194,34 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/nat-alex-wolff/"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "CG5",
+      "support": [],
+      "title": "CG5 Presents: The GAMER Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T22:00:00Z",
+      "url": "https://www.axs.com/events/1666211/cg5-presents-the-gamer-tour-tickets"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "21:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Effin",
+      "support": [
+        "Nikita",
+        "The Wicked",
+        "AYCH"
+      ],
+      "title": "Effin",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T14:00:00Z",
+      "url": "https://www.axs.com/events/1656520/effin-tickets"
     },
     {
       "date": "2027-02-13",
@@ -2789,6 +3272,42 @@
       "url": "https://mercuryeastpresents.com/tm-event/nemzzz-2/"
     },
     {
+      "date": "2027-02-15",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "CHVRCHES",
+      "support": [],
+      "title": "CHVRCHES",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1705117/chvrches-tickets"
+    },
+    {
+      "date": "2027-02-16",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "CHVRCHES",
+      "support": [],
+      "title": "CHVRCHES",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1678786/chvrches-tickets"
+    },
+    {
+      "date": "2027-02-17",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "CHVRCHES",
+      "support": [],
+      "title": "CHVRCHES",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1669973/chvrches-tickets"
+    },
+    {
       "date": "2027-02-17",
       "time": "18:00",
       "venue": "LPR",
@@ -2823,6 +3342,20 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/man-woman-chainsaw/"
+    },
+    {
+      "date": "2027-02-18",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Strings from Paris",
+      "support": [
+        "Aaron Paris"
+      ],
+      "title": "Strings from Paris",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1695065/strings-from-paris-tickets"
     },
     {
       "date": "2027-02-18",
@@ -2888,6 +3421,46 @@
     },
     {
       "date": "2027-02-19",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Beacon Theatre",
+      "headliner": "Lucinda Williams",
+      "support": [
+        "Danny Reidy Band"
+      ],
+      "title": "Lucinda Williams and Her Band",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1695010/lucinda-williams-and-her-band-tickets"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Swimming Paul",
+      "support": [],
+      "title": "Swimming Paul",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-15T16:00:00Z",
+      "url": "https://www.axs.com/events/1647048/swimming-paul-tickets"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Die Spitz",
+      "support": [
+        "Skorts"
+      ],
+      "title": "Die Spitz",
+      "status": "on_sale",
+      "on_sale_at": "2026-04-10T14:00:00Z",
+      "url": "https://www.axs.com/events/1398148/die-spitz-tickets"
+    },
+    {
+      "date": "2027-02-19",
       "time": "19:00",
       "venue": "LPR",
       "room": "The Town Hall",
@@ -2897,6 +3470,20 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://lpr.com/lpr_events/reeders27nyc/"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "21:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "3ee",
+      "support": [
+        "bbyblu"
+      ],
+      "title": "3ee, bbyblu",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/3ee-bbyblu/"
     },
     {
       "date": "2027-02-19",
@@ -2926,6 +3513,33 @@
     },
     {
       "date": "2027-02-20",
+      "time": "21:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "ALLEYCVT",
+      "support": [
+        "Kompany",
+        "Machaki"
+      ],
+      "title": "ALLEYCVT",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1655375/alleycvt-tickets"
+    },
+    {
+      "date": "2027-02-20",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Nu Genea",
+      "support": [],
+      "title": "Nu Genea",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T17:00:00Z",
+      "url": "https://www.axs.com/events/1705126/nu-genea-tickets"
+    },
+    {
+      "date": "2027-02-20",
       "time": "18:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -2946,9 +3560,24 @@
       "headliner": "Punchis Punchis Banda Rave",
       "support": [],
       "title": "Punchis Punchis Banda Rave",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1736961/punchis-punchis-banda-rave-tickets"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "ALLEYCVT",
+      "support": [
+        "Kompany",
+        "Machaki"
+      ],
+      "title": "ALLEYCVT",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1664455/alleycvt-tickets"
     },
     {
       "date": "2027-02-22",
@@ -3069,6 +3698,44 @@
     },
     {
       "date": "2027-02-26",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "MOD SUN",
+      "support": [
+        "Public Works"
+      ],
+      "title": "MOD SUN: Don’t Be A Poet Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1704884/mod-sun-donyt-be-a-poet-tour-tickets"
+    },
+    {
+      "date": "2027-02-26",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Jess Lee",
+      "support": [],
+      "title": "Jess Lee",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T18:00:00Z",
+      "url": "https://www.axs.com/events/1732815/jess-lee-tickets"
+    },
+    {
+      "date": "2027-02-26",
+      "time": "22:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Westend",
+      "support": [],
+      "title": "Westend",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1695012/westend-tickets"
+    },
+    {
+      "date": "2027-02-26",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -3130,6 +3797,58 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/ruby-waters-suppreions-north-america-tour/"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Kings Theatre",
+      "headliner": "Rhiannon Giddens",
+      "support": [],
+      "title": "Rhiannon Giddens",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-18T14:00:00Z",
+      "url": "https://www.axs.com/events/1608347/rhiannon-giddens-tickets"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "PROTECT",
+      "support": [],
+      "title": "PROTECT: Ball Hog For Life",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1735678/protect-ball-hog-for-life-tickets"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Radio City Music Hall",
+      "headliner": "Remi Wolf",
+      "support": [
+        "Emma Ogier"
+      ],
+      "title": "Remi Wolf",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1645226/remi-wolf-tickets"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Vacations",
+      "support": [
+        "Twen"
+      ],
+      "title": "Vacations",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-09T14:00:00Z",
+      "url": "https://www.axs.com/events/1642418/vacations-tickets"
     },
     {
       "date": "2027-02-27",
@@ -3229,6 +3948,18 @@
     },
     {
       "date": "2027-03-04",
+      "time": "18:45",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Michael Shannon \u0026 Jason Narducy",
+      "support": [],
+      "title": "Michael Shannon \u0026 Jason Narducy and Friends play R.E.M.'s Document",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-02T14:00:00Z",
+      "url": "https://www.axs.com/events/1636717/michael-shannon-jason-narducy-and-friends-play-r-e-m-s-document-tickets"
+    },
+    {
+      "date": "2027-03-04",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -3288,6 +4019,61 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/costa/"
+    },
+    {
+      "date": "2027-03-05",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Johnnie Guilbert",
+      "support": [],
+      "title": "Johnnie Guilbert",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1704372/johnnie-guilbert-tickets"
+    },
+    {
+      "date": "2027-03-05",
+      "time": "18:45",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Michael Shannon \u0026 Jason Narducy",
+      "support": [],
+      "title": "Michael Shannon \u0026 Jason Narducy and Friends play R.E.M.’s Document",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-02T14:00:00Z",
+      "url": "https://www.axs.com/events/1636844/michael-shannon-jason-narducy-and-friends-play-rems-document-tickets"
+    },
+    {
+      "date": "2027-03-06",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Supersonic Oasis Tribute",
+      "support": [
+        "Scotia Rose"
+      ],
+      "title": "Supersonic Oasis Tribute",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1698277/supersonic-oasis-tribute-tickets"
+    },
+    {
+      "date": "2027-03-06",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "MERSIV",
+      "support": [
+        "Super Future",
+        "Seth David",
+        "Scarlet House",
+        "2ŁØT"
+      ],
+      "title": "MERSIV- Nostalgia Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1677267/mersiv-nostalgia-tour-tickets"
     },
     {
       "date": "2027-03-06",
@@ -3420,6 +4206,22 @@
     },
     {
       "date": "2027-03-12",
+      "time": "21:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "ZINGARA",
+      "support": [
+        "Gardella",
+        "Bella Renee",
+        "lowkee"
+      ],
+      "title": "ZINGARA",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1655381/zingara-tickets"
+    },
+    {
+      "date": "2027-03-12",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -3438,7 +4240,7 @@
       "headliner": "The Wood Brothers",
       "support": [],
       "title": "The Wood Brothers",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3309"
     },
@@ -3500,9 +4302,21 @@
       "headliner": "Hurray For The Riff Raff",
       "support": [],
       "title": "Hurray For The Riff Raff",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1734294/hurray-for-the-riff-raff-tickets"
+    },
+    {
+      "date": "2027-03-17",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Way Dynamic",
+      "support": [],
+      "title": "Way Dynamic",
+      "status": "on_sale",
+      "on_sale_at": "2026-05-29T14:00:00Z",
+      "url": "https://www.axs.com/events/1463156/way-dynamic-tickets"
     },
     {
       "date": "2027-03-17",
@@ -3544,6 +4358,20 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/beherit/"
+    },
+    {
+      "date": "2027-03-18",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Gang of Youths",
+      "support": [
+        "The Sophs"
+      ],
+      "title": "Gang of Youths",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1695638/gang-of-youths-tickets"
     },
     {
       "date": "2027-03-18",
@@ -3589,7 +4417,7 @@
       "headliner": "Lennon Stella",
       "support": [],
       "title": "Lennon Stella",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1732850/lennon-stella-tickets"
     },
@@ -3618,6 +4446,22 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/midrift/"
+    },
+    {
+      "date": "2027-03-19",
+      "time": "22:30",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Angrybaby",
+      "support": [
+        "IN PARALLEL",
+        "jev",
+        "Lutea"
+      ],
+      "title": "Angrybaby",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1704414/angrybaby-tickets"
     },
     {
       "date": "2027-03-19",
@@ -3665,7 +4509,7 @@
       "headliner": "Luke Chiang",
       "support": [],
       "title": "Luke Chiang",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1730618/luke-chiang-tickets"
     },
@@ -3683,6 +4527,22 @@
     },
     {
       "date": "2027-03-20",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Dayseeker",
+      "support": [
+        "Fit for a King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "title": "Dayseeker",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-04T15:00:00Z",
+      "url": "https://www.axs.com/events/1721128/dayseeker-tickets"
+    },
+    {
+      "date": "2027-03-20",
       "time": "18:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -3692,6 +4552,44 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/gyasi/"
+    },
+    {
+      "date": "2027-03-22",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Beacon Theatre",
+      "headliner": "Ronnie Wood",
+      "support": [],
+      "title": "Ronnie Wood And His AMMO Band",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-18T15:00:00Z",
+      "url": "https://www.axs.com/events/1690348/ronnie-wood-and-his-ammo-band-tickets"
+    },
+    {
+      "date": "2027-03-22",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Blondshell",
+      "support": [
+        "NoSo"
+      ],
+      "title": "Blondshell",
+      "status": "on_sale",
+      "on_sale_at": "2026-05-22T14:00:00Z",
+      "url": "https://www.axs.com/events/1448392/blondshell-tickets"
+    },
+    {
+      "date": "2027-03-23",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Beacon Theatre",
+      "headliner": "Ronnie Wood",
+      "support": [],
+      "title": "Ronnie Wood And His AMMO Band",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-18T15:00:00Z",
+      "url": "https://www.axs.com/events/1705080/ronnie-wood-and-his-ammo-band-tickets"
     },
     {
       "date": "2027-03-23",
@@ -3728,6 +4626,30 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/danielle-ponder-everything-has-changed-the-tour/"
+    },
+    {
+      "date": "2027-03-24",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Brooke Alexx",
+      "support": [],
+      "title": "Brooke Alexx",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-10T15:00:00Z",
+      "url": "https://www.axs.com/events/1590991/brooke-alexx-tickets"
+    },
+    {
+      "date": "2027-03-24",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Wasia Project",
+      "support": [],
+      "title": "Wasia Project",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-02T14:00:00Z",
+      "url": "https://www.axs.com/events/1617570/wasia-project-tickets"
     },
     {
       "date": "2027-03-24",
@@ -3815,6 +4737,18 @@
     },
     {
       "date": "2027-03-26",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "brakence",
+      "support": [],
+      "title": "brakence",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1670787/brakence-tickets"
+    },
+    {
+      "date": "2027-03-26",
       "time": "19:00",
       "venue": "LPR",
       "room": "Main Space",
@@ -3851,6 +4785,20 @@
     },
     {
       "date": "2027-03-27",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Lambrini Girls",
+      "support": [
+        "SPRINTS"
+      ],
+      "title": "Lambrini Girls",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T14:00:00Z",
+      "url": "https://www.axs.com/events/1656062/lambrini-girls-tickets"
+    },
+    {
+      "date": "2027-03-27",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -3863,6 +4811,18 @@
     },
     {
       "date": "2027-03-27",
+      "time": "18:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Martin Luke Brown",
+      "support": [],
+      "title": "Martin Luke Brown",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/martin-luke-brown/"
+    },
+    {
+      "date": "2027-03-27",
       "time": "21:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -3872,6 +4832,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/ricky-chilton/"
+    },
+    {
+      "date": "2027-03-28",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "SZN4",
+      "support": [],
+      "title": "SZN4: I Fear Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-04T15:00:00Z",
+      "url": "https://www.axs.com/events/1721131/szn4-i-fear-tour-tickets"
     },
     {
       "date": "2027-03-29",
@@ -3899,6 +4871,18 @@
     },
     {
       "date": "2027-03-30",
+      "time": "18:30",
+      "venue": "LPR",
+      "room": "Main Space",
+      "headliner": "goat (jp)",
+      "support": [],
+      "title": "goat (jp)",
+      "status": "unknown",
+      "on_sale_at": null,
+      "url": "https://lpr.com/lpr_events/goat27nyc/"
+    },
+    {
+      "date": "2027-03-30",
       "time": "20:00",
       "venue": "Webster Hall",
       "room": null,
@@ -3911,6 +4895,18 @@
     },
     {
       "date": "2027-03-31",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Calema",
+      "support": [],
+      "title": "Calema",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-18T14:00:00Z",
+      "url": "https://www.axs.com/events/1606970/calema-tickets"
+    },
+    {
+      "date": "2027-03-31",
       "time": "19:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -3920,6 +4916,30 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/sleaford-mods/"
+    },
+    {
+      "date": "2027-04-01",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Beirut",
+      "support": [],
+      "title": "Beirut",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1730988/beirut-tickets"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Beirut",
+      "support": [],
+      "title": "Beirut",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-11T14:00:00Z",
+      "url": "https://www.axs.com/events/1598820/beirut-tickets"
     },
     {
       "date": "2027-04-02",
@@ -3956,6 +4976,18 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://www.etix.com/ticket/p/47885834/todd-rundgrendamned-if-i-do-tour-woodstock-bearsville-theater?partner_id=100"
+    },
+    {
+      "date": "2027-04-03",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Beirut",
+      "support": [],
+      "title": "Beirut",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-11T14:00:00Z",
+      "url": "https://www.axs.com/events/1600686/beirut-tickets"
     },
     {
       "date": "2027-04-03",
@@ -4007,6 +5039,49 @@
     },
     {
       "date": "2027-04-04",
+      "time": "19:00",
+      "venue": "Bowery Ballroom",
+      "room": null,
+      "headliner": "sophia stel",
+      "support": [],
+      "title": "sophia stel: the greatest tour of all time",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/sophia-stel-the-greatest-tour-of-all-time/"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "The Plot In You",
+      "support": [
+        "The Devil Wears Prada",
+        "156/Silence"
+      ],
+      "title": "The Plot In You",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1671938/the-plot-in-you-tickets"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "19:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Clutch",
+      "support": [
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "title": "Clutch",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1693152/clutch-tickets"
+    },
+    {
+      "date": "2027-04-04",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -4019,15 +5094,63 @@
     },
     {
       "date": "2027-04-04",
+      "time": "17:00",
+      "venue": "Tarrytown Music Hall",
+      "room": null,
+      "headliner": "Al Di Meola",
+      "support": [],
+      "title": "Al Di Meola: Elegant Gypsy 50th Anniversary Reimagined",
+      "status": "unknown",
+      "on_sale_at": "2026-11-30T15:00:00Z",
+      "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3307"
+    },
+    {
+      "date": "2027-04-04",
       "time": "19:00",
       "venue": "Tarrytown Music Hall",
       "room": null,
       "headliner": "Al Di Meola",
       "support": [],
       "title": "Al Di Meola: Elegant Gypsy 50th Anniversary Reimagined",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3307"
+    },
+    {
+      "date": "2027-04-05",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Milo J",
+      "support": [],
+      "title": "Milo J",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T17:00:00Z",
+      "url": "https://www.axs.com/events/1705085/milo-j-tickets"
+    },
+    {
+      "date": "2027-04-06",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Milo J",
+      "support": [],
+      "title": "Milo J",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T17:00:00Z",
+      "url": "https://www.axs.com/events/1705107/milo-j-tickets"
+    },
+    {
+      "date": "2027-04-07",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "The Wildwoods",
+      "support": [],
+      "title": "The Wildwoods",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1734567/the-wildwoods-tickets"
     },
     {
       "date": "2027-04-07",
@@ -4042,6 +5165,18 @@
       "status": "on_sale",
       "on_sale_at": "2026-05-15T14:00:00Z",
       "url": "https://www.axs.com/events/1444136/elder-tickets"
+    },
+    {
+      "date": "2027-04-08",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "The Backfires",
+      "support": [],
+      "title": "The Backfires",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-04T15:00:00Z",
+      "url": "https://www.axs.com/events/1721127/the-backfires-tickets"
     },
     {
       "date": "2027-04-08",
@@ -4081,6 +5216,34 @@
     },
     {
       "date": "2027-04-10",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Beacon Theatre",
+      "headliner": "Nathaniel Rateliff",
+      "support": [
+        "Hannah Cohen"
+      ],
+      "title": "Nathaniel Rateliff",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1698269/nathaniel-rateliff-tickets"
+    },
+    {
+      "date": "2027-04-10",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Goldie Boutilier",
+      "support": [
+        "Cailin Russo"
+      ],
+      "title": "Goldie Boutilier",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1648194/goldie-boutilier-tickets"
+    },
+    {
+      "date": "2027-04-10",
       "time": "18:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -4102,6 +5265,20 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/iceage/"
+    },
+    {
+      "date": "2027-04-12",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Radio City Music Hall",
+      "headliner": "Lola Young",
+      "support": [
+        "Sofia and The Antoinettes"
+      ],
+      "title": "Lola Young - Everything Begins",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-09T14:00:00Z",
+      "url": "https://www.axs.com/events/1643318/lola-young-everything-begins-tickets"
     },
     {
       "date": "2027-04-12",
@@ -4128,6 +5305,20 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://www.etix.com/ticket/p/98125378/paul-thorn-hayes-carll-woodstock-bearsville-theater?partner_id=100"
+    },
+    {
+      "date": "2027-04-13",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Radio City Music Hall",
+      "headliner": "Death Cab for Cutie",
+      "support": [
+        "Swapmeet"
+      ],
+      "title": "Death Cab for Cutie - I Built You A Tower Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-09-25T14:00:00Z",
+      "url": "https://www.axs.com/events/1610252/death-cab-for-cutie-i-built-you-a-tower-tour-tickets"
     },
     {
       "date": "2027-04-13",
@@ -4173,9 +5364,23 @@
       "headliner": "David Kushner",
       "support": [],
       "title": "David Kushner",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1730734/david-kushner-tickets"
+    },
+    {
+      "date": "2027-04-14",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "George Clanton",
+      "support": [
+        "Ryan Hemsworth"
+      ],
+      "title": "George Clanton",
+      "status": "on_sale",
+      "on_sale_at": "2026-08-07T14:00:00Z",
+      "url": "https://www.axs.com/events/1541864/george-clanton-tickets"
     },
     {
       "date": "2027-04-14",
@@ -4185,7 +5390,7 @@
       "headliner": "Bayaan",
       "support": [],
       "title": "Bayaan",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1733017/bayaan-tickets"
     },
@@ -4200,6 +5405,74 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/butcher-brown/"
+    },
+    {
+      "date": "2027-04-15",
+      "time": "21:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Michael Hakim",
+      "support": [],
+      "title": "Michael Hakim",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/michael-hakim/"
+    },
+    {
+      "date": "2027-04-16",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Beacon Theatre",
+      "headliner": "Toy Factory",
+      "support": [
+        "Oteil Burbridge",
+        "Marcus King",
+        "Charlie Starr",
+        "Josh Shilling",
+        "Paul T. Riddle with Sam Bush \u0026 Jimmy Rector"
+      ],
+      "title": "Toy Factory Project",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1735987/toy-factory-project-tickets"
+    },
+    {
+      "date": "2027-04-16",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Infosys Theater at Madison Square Garden",
+      "headliner": "TAEMIN",
+      "support": [],
+      "title": "TAEMIN",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1729182/taemin-tickets"
+    },
+    {
+      "date": "2027-04-16",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Rasputina",
+      "support": [
+        "Buffalo Nichols"
+      ],
+      "title": "Rasputina",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1698271/rasputina-tickets"
+    },
+    {
+      "date": "2027-04-16",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "deca joins",
+      "support": [],
+      "title": "deca joins",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-28T14:00:00Z",
+      "url": "https://www.axs.com/events/1669971/deca-joins-tickets"
     },
     {
       "date": "2027-04-16",
@@ -4264,6 +5537,18 @@
       "url": "https://www.axs.com/events/1687954/ricky-montgomery-the-monty-tour-tickets"
     },
     {
+      "date": "2027-04-18",
+      "time": "19:00",
+      "venue": "Bowery Ballroom",
+      "room": null,
+      "headliner": "Absolutely",
+      "support": [],
+      "title": "Absolutely: Paracosm the Tour",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/absolutely-paracosm-the-tour-2/"
+    },
+    {
       "date": "2027-04-19",
       "time": "19:00",
       "venue": "Bowery Ballroom",
@@ -4307,7 +5592,7 @@
       "headliner": "Marc Scibilia",
       "support": [],
       "title": "Marc Scibilia",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1736913/marc-scibilia-tickets"
     },
@@ -4336,6 +5621,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/gus-dapperton-4-dear-life-tour/"
+    },
+    {
+      "date": "2027-04-21",
+      "time": "18:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Brooke Combe",
+      "support": [],
+      "title": "Brooke Combe",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/brooke-combe/"
     },
     {
       "date": "2027-04-21",
@@ -4402,6 +5699,42 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/my-new-band-believe/"
+    },
+    {
+      "date": "2027-04-23",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Dylan",
+      "support": [],
+      "title": "Dylan",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1698264/dylan-tickets"
+    },
+    {
+      "date": "2027-04-23",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Dogpark",
+      "support": [],
+      "title": "Dogpark",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-28T16:00:00Z",
+      "url": "https://www.axs.com/events/1675750/dogpark-tickets"
+    },
+    {
+      "date": "2027-04-24",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Palaye Royale",
+      "support": [],
+      "title": "Palaye Royale",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-09T14:00:00Z",
+      "url": "https://www.axs.com/events/1642352/palaye-royale-tickets"
     },
     {
       "date": "2027-04-24",
@@ -4521,6 +5854,18 @@
     },
     {
       "date": "2027-04-30",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "elbow",
+      "support": [],
+      "title": "elbow - Asleep In The Back 25th Anniversary Tour",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-04T15:00:00Z",
+      "url": "https://www.axs.com/events/1724049/elbow-asleep-in-the-back-25th-anniversary-tour-tickets"
+    },
+    {
+      "date": "2027-04-30",
       "time": "18:30",
       "venue": "LPR",
       "room": "Main Space",
@@ -4542,6 +5887,32 @@
       "status": "on_sale",
       "on_sale_at": "2026-11-13T15:00:00Z",
       "url": "https://www.axs.com/events/1694756/leo-middea-tickets"
+    },
+    {
+      "date": "2027-05-01",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Leon Bridges",
+      "support": [
+        "El Michels Affair and Mari Froes"
+      ],
+      "title": "Leon Bridges",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1645214/leon-bridges-tickets"
+    },
+    {
+      "date": "2027-05-01",
+      "time": "21:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "The Hellp",
+      "support": [],
+      "title": "The Hellp",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1734558/the-hellp-tickets"
     },
     {
       "date": "2027-05-01",
@@ -4631,6 +6002,18 @@
     },
     {
       "date": "2027-05-07",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Kings Theatre",
+      "headliner": "Nick Cave",
+      "support": [],
+      "title": "Nick Cave",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1685005/nick-cave-tickets"
+    },
+    {
+      "date": "2027-05-07",
       "time": "18:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -4640,6 +6023,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/paloma-morphy-2/"
+    },
+    {
+      "date": "2027-05-08",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Kings Theatre",
+      "headliner": "Nick Cave",
+      "support": [],
+      "title": "Nick Cave",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1685006/nick-cave-tickets"
     },
     {
       "date": "2027-05-08",
@@ -4693,6 +6088,18 @@
     },
     {
       "date": "2027-05-13",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Clap Your Hands Say Yeah",
+      "support": [],
+      "title": "Clap Your Hands Say Yeah",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T14:00:00Z",
+      "url": "https://www.axs.com/events/1668767/clap-your-hands-say-yeah-tickets"
+    },
+    {
+      "date": "2027-05-13",
       "time": "19:00",
       "venue": "LPR",
       "room": "Littlefield",
@@ -4716,6 +6123,54 @@
       "status": "on_sale",
       "on_sale_at": "2026-11-13T15:00:00Z",
       "url": "https://www.axs.com/events/1695075/getdown-services-tickets"
+    },
+    {
+      "date": "2027-05-14",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "76th Street",
+      "support": [],
+      "title": "76th Street",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1700559/76th-street-tickets"
+    },
+    {
+      "date": "2027-05-15",
+      "time": "18:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Forest Hills Stadium",
+      "headliner": "BUNT.",
+      "support": [],
+      "title": "BUNT.",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1672938/bunt-tickets"
+    },
+    {
+      "date": "2027-05-15",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Racket",
+      "headliner": "Ron Gallo",
+      "support": [],
+      "title": "Ron Gallo",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1705510/ron-gallo-tickets"
+    },
+    {
+      "date": "2027-05-15",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Radio City Music Hall",
+      "headliner": "Hermanos Gutiérrez",
+      "support": [],
+      "title": "Hermanos Gutiérrez",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1681428/hermanos-gutierrez-tickets"
     },
     {
       "date": "2027-05-16",
@@ -4754,6 +6209,30 @@
       "url": "https://lpr.com/lpr_events/motfd27nyc/"
     },
     {
+      "date": "2027-05-18",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Circa Survive",
+      "support": [],
+      "title": "Circa Survive",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T18:00:00Z",
+      "url": "https://www.axs.com/events/1700612/circa-survive-tickets"
+    },
+    {
+      "date": "2027-05-19",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Circa Survive",
+      "support": [],
+      "title": "Circa Survive",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1688947/circa-survive-tickets"
+    },
+    {
       "date": "2027-05-19",
       "time": "18:30",
       "venue": "LPR",
@@ -4764,6 +6243,59 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://lpr.com/lpr_events/mm26nyc/"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Kings Theatre",
+      "headliner": "Damien Rice",
+      "support": [],
+      "title": "Damien Rice",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T14:00:00Z",
+      "url": "https://www.axs.com/events/1653832/damien-rice-tickets"
+    },
+    {
+      "date": "2027-05-22",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Terminal 5",
+      "headliner": "Hum",
+      "support": [
+        "Pelican",
+        "The Life and Times"
+      ],
+      "title": "Hum",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1670034/hum-tickets"
+    },
+    {
+      "date": "2027-05-22",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Kings Theatre",
+      "headliner": "Damien Rice",
+      "support": [],
+      "title": "Damien Rice",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T14:00:00Z",
+      "url": "https://www.axs.com/events/1653835/damien-rice-tickets"
+    },
+    {
+      "date": "2027-05-22",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Ocean Alley",
+      "support": [
+        "Winston Surfshirt"
+      ],
+      "title": "Ocean Alley",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1674997/ocean-alley-tickets"
     },
     {
       "date": "2027-05-25",
@@ -4792,14 +6324,80 @@
     {
       "date": "2027-05-26",
       "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Madra Salach",
+      "support": [],
+      "title": "Madra Salach",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1732857/madra-salach-tickets"
+    },
+    {
+      "date": "2027-05-26",
+      "time": "20:00",
       "venue": "Webster Hall",
       "room": null,
       "headliner": "Chuwi",
       "support": [],
       "title": "Chuwi",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1733053/chuwi-tickets"
+    },
+    {
+      "date": "2027-05-27",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Ella Langley",
+      "support": [
+        "Muscadine Bloodline",
+        "Gabriella Rose"
+      ],
+      "title": "Ella Langley",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-10T16:00:00Z",
+      "url": "https://www.axs.com/events/1729209/ella-langley-tickets"
+    },
+    {
+      "date": "2027-05-28",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Ella Langley",
+      "support": [
+        "Muscadine Bloodline",
+        "Gabriella Rose"
+      ],
+      "title": "Ella Langley",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-10T18:00:00Z",
+      "url": "https://www.axs.com/events/1729210/ella-langley-tickets"
+    },
+    {
+      "date": "2027-06-02",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "She Past Away",
+      "support": [],
+      "title": "She Past Away",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1650483/she-past-away-tickets"
+    },
+    {
+      "date": "2027-06-04",
+      "time": "21:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Danz CM",
+      "support": [],
+      "title": "Danz CM",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/danz-cm-2/"
     },
     {
       "date": "2027-06-05",
@@ -4814,6 +6412,32 @@
       "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3313"
     },
     {
+      "date": "2027-06-18",
+      "time": "20:00",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Whitney",
+      "support": [
+        "w/ Tyler Ballgame"
+      ],
+      "title": "Whitney",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-13T15:00:00Z",
+      "url": "https://www.axs.com/events/1694427/whitney-tickets"
+    },
+    {
+      "date": "2027-06-19",
+      "time": "18:30",
+      "venue": "Bowery Presents NYC",
+      "room": "Forest Hills Stadium",
+      "headliner": "Big Thief",
+      "support": [],
+      "title": "Big Thief",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1695440/big-thief-tickets"
+    },
+    {
       "date": "2027-06-20",
       "time": "20:00",
       "venue": "Bearsville Theater",
@@ -4826,6 +6450,132 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://www.etix.com/ticket/p/75978214/whitneylight-upon-the-lake-10th-anniversary-tour-woodstock-bearsville-theater?partner_id=100"
+    },
+    {
+      "date": "2027-06-21",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Slayyyter",
+      "support": [
+        "The Dare"
+      ],
+      "title": "Slayyyter",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-16T14:00:00Z",
+      "url": "https://www.axs.com/events/1656025/slayyyter-tickets"
+    },
+    {
+      "date": "2027-06-22",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Slayyyter",
+      "support": [
+        "The Dare"
+      ],
+      "title": "Slayyyter",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-11T15:00:00Z",
+      "url": "https://www.axs.com/events/1672969/slayyyter-tickets"
+    },
+    {
+      "date": "2027-06-24",
+      "time": "19:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Madison Square Garden",
+      "headliner": "Lizzy McAlpine",
+      "support": [
+        "Searows",
+        "Post Animal"
+      ],
+      "title": "Lizzy McAlpine",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-02T14:00:00Z",
+      "url": "https://www.axs.com/events/1627866/lizzy-mcalpine-tickets"
+    },
+    {
+      "date": "2027-06-24",
+      "time": "19:30",
+      "venue": "Brooklyn Steel",
+      "room": null,
+      "headliner": "Joshua Slone",
+      "support": [
+        "PHIL KANE"
+      ],
+      "title": "Joshua Slone",
+      "status": "on_sale",
+      "on_sale_at": "2026-12-04T15:00:00Z",
+      "url": "https://www.axs.com/events/1723005/joshua-slone-tickets"
+    },
+    {
+      "date": "2027-07-17",
+      "time": "18:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Forest Hills Stadium",
+      "headliner": "Barry Can't Swim",
+      "support": [
+        "salute",
+        "HAAi",
+        "Beewack"
+      ],
+      "title": "Barry Can't Swim",
+      "status": "coming_soon",
+      "on_sale_at": "2026-12-16T15:00:00Z",
+      "url": "https://www.axs.com/events/1726921/barry-cant-swim-tickets"
+    },
+    {
+      "date": "2027-07-27",
+      "time": "18:30",
+      "venue": "Bowery Presents NYC",
+      "room": "Prospect Park Bandshell",
+      "headliner": "The Teskey Brothers",
+      "support": [
+        "Durand Jones \u0026 The Indications",
+        "Steph Strings"
+      ],
+      "title": "The Teskey Brothers and Durand Jones \u0026 The Indications",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1704377/the-teskey-brothers-and-durand-jones-the-indications-tickets"
+    },
+    {
+      "date": "2027-07-30",
+      "time": "18:45",
+      "venue": "Bowery Presents NYC",
+      "room": "Forest Hills Stadium",
+      "headliner": "Jason Isbell and the 400 Unit",
+      "support": [
+        "Drive-By Truckers"
+      ],
+      "title": "Jason Isbell and the 400 Unit \u0026 Drive-By Truckers",
+      "status": "on_sale",
+      "on_sale_at": "2026-11-20T15:00:00Z",
+      "url": "https://www.axs.com/events/1679106/jason-isbell-and-the-400-unit-drive-by-truckers-tickets"
+    },
+    {
+      "date": "2027-08-17",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Radio City Music Hall",
+      "headliner": "Sienna Spiro",
+      "support": [],
+      "title": "Sienna Spiro",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-23T14:00:00Z",
+      "url": "https://www.axs.com/events/1668758/sienna-spiro-tickets"
+    },
+    {
+      "date": "2027-08-18",
+      "time": "20:00",
+      "venue": "Bowery Presents NYC",
+      "room": "Radio City Music Hall",
+      "headliner": "Sienna Spiro",
+      "support": [],
+      "title": "Sienna Spiro",
+      "status": "on_sale",
+      "on_sale_at": "2026-10-30T14:00:00Z",
+      "url": "https://www.axs.com/events/1670870/sienna-spiro-tickets"
     },
     {
       "date": "2027-09-19",
