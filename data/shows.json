@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:16:00Z",
+  "generated_at": "2026-12-19T15:57:49Z",
   "venues": [
     {
       "name": "Mercury Lounge",
@@ -14,7 +14,7 @@
       "name": "Bowery Ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/",
       "ok": true,
-      "shows": 70,
+      "shows": 69,
       "skipped": 2,
       "latest_date": "2027-05-26",
       "error": null
@@ -32,7 +32,7 @@
       "name": "Brooklyn Steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel/",
       "ok": true,
-      "shows": 44,
+      "shows": 43,
       "skipped": 0,
       "latest_date": "2027-06-24",
       "error": null
@@ -43,14 +43,14 @@
       "ok": true,
       "shows": 52,
       "skipped": 0,
-      "latest_date": "2027-09-17",
+      "latest_date": "2027-12-02",
       "error": null
     },
     {
       "name": "Bowery Presents NYC",
       "url": "https://www.bowerypresents.com/new-york-metro/calendar/",
       "ok": true,
-      "shows": 82,
+      "shows": 78,
       "skipped": 0,
       "latest_date": "2027-08-18",
       "error": null
@@ -77,7 +77,7 @@
       "name": "The Grand",
       "url": "https://thegrandcroton.com/",
       "ok": true,
-      "shows": 26,
+      "shows": 25,
       "skipped": 0,
       "latest_date": "2027-02-27",
       "error": null
@@ -86,7 +86,7 @@
       "name": "Tarrytown Music Hall",
       "url": "https://tickets.tarrytownmusichall.org/",
       "ok": true,
-      "shows": 21,
+      "shows": 20,
       "skipped": 0,
       "latest_date": "2027-06-05",
       "error": null
@@ -102,211 +102,6 @@
     }
   ],
   "shows": [
-    {
-      "date": "2026-12-17",
-      "time": "19:00",
-      "venue": "Bowery Ballroom",
-      "room": null,
-      "headliner": "Thee Sinseers",
-      "support": [
-        "Taylor Williams"
-      ],
-      "title": "Thee Sinseers: Love Stories Tour",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/thee-sinseers-love-stories-tour/"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Madison Square Garden",
-      "headliner": "Andrea Bocelli",
-      "support": [],
-      "title": "Andrea Bocelli",
-      "status": "on_sale",
-      "on_sale_at": "2026-02-06T15:00:00Z",
-      "url": "https://www.axs.com/events/1313990/andrea-bocelli-tickets"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Racket",
-      "headliner": "Holidelic",
-      "support": [
-        "- Vernon Reid from Living Colour"
-      ],
-      "title": "Holidelic",
-      "status": "on_sale",
-      "on_sale_at": "2026-10-06T14:00:00Z",
-      "url": "https://www.axs.com/events/1644694/holidelic-tickets"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "18:30",
-      "venue": "LPR",
-      "room": "Main Space",
-      "headliner": "Jon McLaughlin",
-      "support": [],
-      "title": "Jon McLaughlin",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/jm26nyc/"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "18:30",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "A Very Mercury Christmas",
-      "support": [
-        "Wormburner",
-        "Christopher John Campion",
-        "Vincent Brue"
-      ],
-      "title": "A Very Mercury Christmas – 20th Anniversary show! Featuring Yule Dogs",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/a-very-mercury-christmas-20th-anniversary-show-featuring-yule-dogs/"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "20:00",
-      "venue": "Tarrytown Music Hall",
-      "room": null,
-      "headliner": "Fantastic Cat",
-      "support": [
-        "Low Cut Connie"
-      ],
-      "title": "Fantastic Cat w/ very special guest Low Cut Connie (solo) 107.1 The Peak’s Holiday Hang",
-      "status": "on_sale",
-      "on_sale_at": "2026-09-15T14:00:00Z",
-      "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3278"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "19:30",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "Dan Zlotnick",
-      "support": [],
-      "title": "Dan Zlotnick",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://thegrandcroton.com/happening/dan-zlotnick"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:00",
-      "venue": "Bowery Ballroom",
-      "room": null,
-      "headliner": "Matt Rogers",
-      "support": [],
-      "title": "Matt Rogers: THIS TIME IT’S *REALLY* CHRISTMAS Tour",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/matt-rogers-this-time-its-really-christmas-tour/"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Kings Theatre",
-      "headliner": "Lord Huron",
-      "support": [],
-      "title": "An Evening with Lord Huron",
-      "status": "on_sale",
-      "on_sale_at": "2026-08-07T14:00:00Z",
-      "url": "https://www.axs.com/events/1546644/an-evening-with-lord-huron-tickets"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Racket",
-      "headliner": "The Cropsey Records Christmas Rumble",
-      "support": [
-        "SBCW WRESTLING",
-        "Contract",
-        "SAMSARA",
-        "Uncle Skunk"
-      ],
-      "title": "The Cropsey Records Christmas Rumble",
-      "status": "on_sale",
-      "on_sale_at": "2026-10-06T14:00:00Z",
-      "url": "https://www.axs.com/events/1644704/the-cropsey-records-christmas-rumble-tickets"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "22:00",
-      "venue": "Brooklyn Steel",
-      "room": null,
-      "headliner": "LYNY",
-      "support": [
-        "No Signal (FROSTTOP x RemK)",
-        "Stoop Noise",
-        "Mosborne"
-      ],
-      "title": "LYNY",
-      "status": "on_sale",
-      "on_sale_at": "2026-09-25T14:00:00Z",
-      "url": "https://www.axs.com/events/1622811/lyny-tickets"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "18:00",
-      "venue": "LPR",
-      "room": "Main Space",
-      "headliner": "The Slackers",
-      "support": [],
-      "title": "The Slackers",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/slackerslpr26/"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "18:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Miss Teen America",
-      "support": [
-        "Social Station"
-      ],
-      "title": "Miss Teen America",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/miss-teen-america/"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "21:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Kiki Kramer",
-      "support": [
-        "Tyler Miller"
-      ],
-      "title": "Kiki Kramer, Tyler Miller",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/kiki-kramer-tyler-miller/"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:00",
-      "venue": "Webster Hall",
-      "room": null,
-      "headliner": "Club 1BD",
-      "support": [
-        "Durand Bernarr"
-      ],
-      "title": "Club 1BD ft. Durand Bernarr",
-      "status": "on_sale",
-      "on_sale_at": "2026-11-13T15:00:00Z",
-      "url": "https://www.axs.com/events/1695029/club-1bd-ft-durand-bernarr-tickets"
-    },
     {
       "date": "2026-12-19",
       "time": "20:00",
@@ -766,12 +561,12 @@
       "time": "22:30",
       "venue": "Webster Hall",
       "room": null,
-      "headliner": "Heated Rivalry Night New Year's Eve",
+      "headliner": "Club 90s",
       "support": [],
-      "title": "Heated Rivalry Night New Year's Eve",
+      "title": "Club 90s: Heated Rivalry Night New Year's Eve",
       "status": "on_sale",
       "on_sale_at": "2026-11-17T17:00:00Z",
-      "url": "https://www.axs.com/events/1704391/heated-rivalry-night-new-year-s-eve-tickets"
+      "url": "https://www.axs.com/events/1704391/club-90s-heated-rivalry-night-new-years-eve-tickets"
     },
     {
       "date": "2027-01-02",
@@ -1188,6 +983,20 @@
       "url": "https://lpr.com/lpr_events/wjz27nyc/"
     },
     {
+      "date": "2027-01-14",
+      "time": "21:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Someone Upstairs",
+      "support": [
+        "Limbo Baby"
+      ],
+      "title": "Someone Upstairs, Limbo Baby",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/someone-upstairs-limbo-baby/"
+    },
+    {
       "date": "2027-01-15",
       "time": "20:00",
       "venue": "Bearsville Theater",
@@ -1487,6 +1296,21 @@
     },
     {
       "date": "2027-01-21",
+      "time": "18:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "LUCI",
+      "support": [
+        "Figure of Fun",
+        "Tearsxjoy"
+      ],
+      "title": "LUCI",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/luci/"
+    },
+    {
+      "date": "2027-01-21",
       "time": "21:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -1703,6 +1527,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/isabel-van-gelder/"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "21:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Sameer Joshi",
+      "support": [],
+      "title": "Sameer Joshi",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/sameer-joshi/"
     },
     {
       "date": "2027-01-23",
@@ -3508,7 +3344,7 @@
       "date": "2027-02-28",
       "time": "19:00",
       "venue": "LPR",
-      "room": "Main Space",
+      "room": "Littlefield",
       "headliner": "Jungle Brothers",
       "support": [],
       "title": "Jungle Brothers",
@@ -3939,6 +3775,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/radio-free-alice/"
+    },
+    {
+      "date": "2027-03-15",
+      "time": "19:00",
+      "venue": "LPR",
+      "room": "Main Space",
+      "headliner": "The Rescues",
+      "support": [],
+      "title": "The Rescues",
+      "status": "unknown",
+      "on_sale_at": null,
+      "url": "https://lpr.com/lpr_events/rescues27nyc/"
     },
     {
       "date": "2027-03-16",
@@ -4540,7 +4388,7 @@
       "headliner": "William Shatner \u0026 The *uckers",
       "support": [],
       "title": "William Shatner \u0026 The *uckers",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-18T15:00:00Z",
       "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3316"
     },
@@ -4889,6 +4737,18 @@
     },
     {
       "date": "2027-04-07",
+      "time": "19:00",
+      "venue": "Bowery Ballroom",
+      "room": null,
+      "headliner": "Sylvie",
+      "support": [],
+      "title": "Sylvie",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/sylvie/"
+    },
+    {
+      "date": "2027-04-07",
       "time": "20:00",
       "venue": "Bowery Presents NYC",
       "room": "Racket",
@@ -4898,6 +4758,18 @@
       "status": "on_sale",
       "on_sale_at": "2026-12-11T15:00:00Z",
       "url": "https://www.axs.com/events/1734567/the-wildwoods-tickets"
+    },
+    {
+      "date": "2027-04-07",
+      "time": "19:00",
+      "venue": "LPR",
+      "room": "Main Space",
+      "headliner": "Delicate Steve",
+      "support": [],
+      "title": "Delicate Steve",
+      "status": "unknown",
+      "on_sale_at": null,
+      "url": "https://lpr.com/lpr_events/ds27nyc/"
     },
     {
       "date": "2027-04-07",
@@ -5900,9 +5772,14 @@
       "venue": "Webster Hall",
       "room": null,
       "headliner": "Alarm Will Sound",
-      "support": [],
+      "support": [
+        "featuring SOPHIE",
+        "Aphex Twin",
+        "Jlin",
+        "live on acoustic instruments"
+      ],
       "title": "Alarm Will Sound",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-18T15:00:00Z",
       "url": "https://www.axs.com/events/1745601/alarm-will-sound-tickets"
     },
@@ -6348,7 +6225,7 @@
       "headliner": "A Heartwell Ending",
       "support": [],
       "title": "A Heartwell Ending",
-      "status": "coming_soon",
+      "status": "on_sale",
       "on_sale_at": "2026-12-18T15:00:00Z",
       "url": "https://www.axs.com/events/1742462/a-heartwell-ending-tickets"
     },
@@ -6468,6 +6345,18 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://lpr.com/lpr_events/maudlin27nyc/"
+    },
+    {
+      "date": "2027-12-02",
+      "time": "20:00",
+      "venue": "Webster Hall",
+      "room": null,
+      "headliner": "Moi dix Mois",
+      "support": [],
+      "title": "Moi dix Mois",
+      "status": "coming_soon",
+      "on_sale_at": "2027-01-18T19:00:00Z",
+      "url": "https://www.axs.com/events/1752725/moi-dix-mois-tickets"
     }
   ]
 }
