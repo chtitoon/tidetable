@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T15:57:49Z",
+  "generated_at": "2026-12-21T20:21:12Z",
   "venues": [
     {
       "name": "Mercury Lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/",
       "ok": true,
-      "shows": 100,
+      "shows": 97,
       "skipped": 0,
       "latest_date": "2027-06-04",
       "error": null
@@ -41,7 +41,7 @@
       "name": "Webster Hall",
       "url": "https://www.websterhall.com/shows/",
       "ok": true,
-      "shows": 52,
+      "shows": 51,
       "skipped": 0,
       "latest_date": "2027-12-02",
       "error": null
@@ -50,7 +50,7 @@
       "name": "Bowery Presents NYC",
       "url": "https://www.bowerypresents.com/new-york-metro/calendar/",
       "ok": true,
-      "shows": 78,
+      "shows": 77,
       "skipped": 0,
       "latest_date": "2027-08-18",
       "error": null
@@ -59,7 +59,7 @@
       "name": "LPR",
       "url": "https://lpr.com/",
       "ok": true,
-      "shows": 72,
+      "shows": 71,
       "skipped": 0,
       "latest_date": "2027-10-02",
       "error": null
@@ -77,7 +77,7 @@
       "name": "The Grand",
       "url": "https://thegrandcroton.com/",
       "ok": true,
-      "shows": 25,
+      "shows": 23,
       "skipped": 0,
       "latest_date": "2027-02-27",
       "error": null
@@ -86,7 +86,7 @@
       "name": "Tarrytown Music Hall",
       "url": "https://tickets.tarrytownmusichall.org/",
       "ok": true,
-      "shows": 20,
+      "shows": 19,
       "skipped": 0,
       "latest_date": "2027-06-05",
       "error": null
@@ -95,204 +95,13 @@
       "name": "Bearsville Theater",
       "url": "https://bearsvilletheater.com/",
       "ok": true,
-      "shows": 28,
+      "shows": 27,
       "skipped": 0,
       "latest_date": "2027-06-20",
       "error": null
     }
   ],
   "shows": [
-    {
-      "date": "2026-12-19",
-      "time": "20:00",
-      "venue": "Bearsville Theater",
-      "room": null,
-      "headliner": "Rhett Miller \u0026 The All-Stars",
-      "support": [
-        "Pete Mancini"
-      ],
-      "title": "Rhett Miller \u0026 The All-Stars: Christmas All-Stars",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://www.etix.com/ticket/p/51775712/rhett-miller-the-allstarschristmas-allstars-woodstock-bearsville-theater?partner_id=100"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "20:00",
-      "venue": "Bowery Ballroom",
-      "room": null,
-      "headliner": "Matt Rogers",
-      "support": [],
-      "title": "Matt Rogers: THIS TIME IT’S *REALLY* CHRISTMAS Tour",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/matt-rogers-this-time-its-really-christmas-tour-2/"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "20:00",
-      "venue": "Bowery Presents NYC",
-      "room": "Kings Theatre",
-      "headliner": "Lord Huron",
-      "support": [],
-      "title": "An Evening with Lord Huron",
-      "status": "on_sale",
-      "on_sale_at": "2026-08-07T14:00:00Z",
-      "url": "https://www.axs.com/events/1546645/an-evening-with-lord-huron-tickets"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "19:00",
-      "venue": "LPR",
-      "room": "The Sultan Room",
-      "headliner": "Mondo Cozmo",
-      "support": [],
-      "title": "Mondo Cozmo",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/mc26bk/"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "18:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Morrissey Blvd",
-      "support": [
-        "Sound Hound"
-      ],
-      "title": "Morrissey Blvd",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/morrissey-blvd/"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "21:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Horizon Wireless",
-      "support": [],
-      "title": "Horizon Wireless",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/horizon-wireless/"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "20:00",
-      "venue": "Tarrytown Music Hall",
-      "room": null,
-      "headliner": "Darlene Love",
-      "support": [],
-      "title": "Darlene Love: Love For The Holidays",
-      "status": "on_sale",
-      "on_sale_at": "2026-06-19T16:00:00Z",
-      "url": "https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3225"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "21:00",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "All My Friends",
-      "support": [],
-      "title": "All My Friends",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://events.ticketleap.com/tickets/thegrandcroton/all-my-friends-25th-anniversary"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "19:00",
-      "venue": "Webster Hall",
-      "room": null,
-      "headliner": "Club 90s",
-      "support": [],
-      "title": "Club 90s: GLEE NIGHT",
-      "status": "on_sale",
-      "on_sale_at": "2026-10-15T15:00:00Z",
-      "url": "https://www.axs.com/events/1662606/club-90s-glee-night-tickets"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "18:00",
-      "venue": "LPR",
-      "room": "Littlefield",
-      "headliner": "The Slackers",
-      "support": [],
-      "title": "The Slackers",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/slackerslfield26/"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "18:30",
-      "venue": "LPR",
-      "room": "Main Space",
-      "headliner": "The Weight Band",
-      "support": [],
-      "title": "The Weight Band",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://lpr.com/lpr_events/weightband26nyc/"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "17:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Aaron Abramowitz",
-      "support": [
-        "Mae \u0026 Henry",
-        "Andie Mechanic"
-      ],
-      "title": "Aaron Abramowitz, Mae \u0026 Henry, Andie Mechanic",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/aaron-abramowitz-mae-henry-andie-mechanic/"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "20:00",
-      "venue": "Mercury Lounge",
-      "room": null,
-      "headliner": "Enstrife",
-      "support": [
-        "Starfox and the Fleet",
-        "Witchforce",
-        "Calliope Wren and the Mus"
-      ],
-      "title": "Enstrife, Starfox and the Fleet, Witchforce, Calliope Wren and the Mus",
-      "status": "on_sale",
-      "on_sale_at": null,
-      "url": "https://mercuryeastpresents.com/tm-event/enstrife-starfox-and-the-fleet-witchforce-calliope-wren-and-the-mus/"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "11:00",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "Live Music Brunch",
-      "support": [],
-      "title": "Live Music Brunch",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://thegrandcroton.com/happening/live-music-brunch-2-m9aw4"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "17:30",
-      "venue": "The Grand",
-      "room": null,
-      "headliner": "Christmas Cabaret",
-      "support": [],
-      "title": "Christmas Cabaret",
-      "status": "unknown",
-      "on_sale_at": null,
-      "url": "https://events.ticketleap.com/tickets/thegrandcroton/christmas-cabaret"
-    },
     {
       "date": "2026-12-21",
       "time": "18:00",
@@ -397,6 +206,18 @@
       "status": "on_sale",
       "on_sale_at": null,
       "url": "https://mercuryeastpresents.com/tm-event/big-shrimp-visions-album-release-party/"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:30",
+      "venue": "The Grand",
+      "room": null,
+      "headliner": "Both",
+      "support": [],
+      "title": "Both",
+      "status": "unknown",
+      "on_sale_at": null,
+      "url": "https://thegrandcroton.com/happening/both-2"
     },
     {
       "date": "2026-12-29",
@@ -1332,6 +1153,18 @@
       "status": "unknown",
       "on_sale_at": null,
       "url": "https://thegrandcroton.com/happening/reeya-banerjee"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "20:00",
+      "venue": "Bowery Ballroom",
+      "room": null,
+      "headliner": "Khantrast",
+      "support": [],
+      "title": "Khantrast",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/khantrast/"
     },
     {
       "date": "2027-01-22",
@@ -2609,6 +2442,18 @@
     },
     {
       "date": "2027-02-13",
+      "time": "18:00",
+      "venue": "LPR",
+      "room": "Main Space",
+      "headliner": "The Smiths Tribute NYC",
+      "support": [],
+      "title": "The Smiths Tribute NYC",
+      "status": "unknown",
+      "on_sale_at": null,
+      "url": "https://lpr.com/lpr_events/altvday27nyc/"
+    },
+    {
+      "date": "2027-02-13",
       "time": "20:00",
       "venue": "Tarrytown Music Hall",
       "room": null,
@@ -2939,6 +2784,18 @@
     },
     {
       "date": "2027-02-20",
+      "time": "18:30",
+      "venue": "LPR",
+      "room": "Main Space",
+      "headliner": "Beyond Vaudeville",
+      "support": [],
+      "title": "Beyond Vaudeville",
+      "status": "unknown",
+      "on_sale_at": null,
+      "url": "https://lpr.com/lpr_events/bv27nyc/"
+    },
+    {
+      "date": "2027-02-20",
       "time": "18:00",
       "venue": "Mercury Lounge",
       "room": null,
@@ -2977,6 +2834,18 @@
       "status": "on_sale",
       "on_sale_at": "2026-10-16T14:00:00Z",
       "url": "https://www.axs.com/events/1664455/alleycvt-tickets"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "20:00",
+      "venue": "Mercury Lounge",
+      "room": null,
+      "headliner": "Remo Drive (2-piece tour)",
+      "support": [],
+      "title": "Remo Drive (2-piece tour)",
+      "status": "on_sale",
+      "on_sale_at": null,
+      "url": "https://mercuryeastpresents.com/tm-event/remo-drive-2-piece-tour/"
     },
     {
       "date": "2027-02-22",
